@@ -1,0 +1,15 @@
+# Backend
+shorturl-backend/target/
+shorturl-backend/.env
+shorturl-backend/*.env
+
+# Frontend
+shorturl-frontend/node_modules/
+shorturl-frontend/dist/
+shorturl-frontend/.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
